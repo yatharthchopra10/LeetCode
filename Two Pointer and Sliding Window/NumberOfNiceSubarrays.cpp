@@ -2,6 +2,7 @@
 using namespace std;
 
 int count(vector<int> &a, int k){
+    if(k < 0) return 0;
     int l = 0;
     int r = 0;
     int count = 0;
@@ -12,7 +13,7 @@ int count(vector<int> &a, int k){
             sum -= a[l] % 2;
             l++;
         }
-        if(sum == k) count += r - l + 1;
+        count += r - l + 1;
         r++;
     }
     return count;
