@@ -1,6 +1,7 @@
 #include<iostream>
 using namespace std;
 
+// Time Complexity and Space Comnplexity is same as for Binary Sum because we are converting the given array into a binary array by using the modulo operator.
 int count(vector<int> &a, int k){
     if(k < 0) return 0;
     int l = 0;
@@ -21,4 +22,14 @@ int count(vector<int> &a, int k){
 
 int niceSubarrays(vector<int> &a, int k){
     return (count(a, k) - count(a, (k - 1)));
+}
+
+int main(){
+    int n;
+    int k;
+    cin >> n >> k;
+    vector<int> a(n);
+    for(int i = 0; i < a.size(); i++) cin >> a[i];
+    cout << niceSubarrays(a, k);
+    return 0;
 }
