@@ -46,7 +46,7 @@ string minWindowSubstring(string s, string t){
                 minLen = r - l + 1;
                 start = l;
             }
-            mpp[s[l]]--;
+            mpp[s[l]]++;
             if(mpp[s[l]] > 0) count--;
             l++;
         }
