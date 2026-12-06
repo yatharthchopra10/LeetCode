@@ -1,7 +1,7 @@
 #include<iostream>
 using namespace std;
 
-// Time Complexity: O(log N)
+// Time Complexity: 2 * O(log N)
 // Space Complexity: O(1)
 vector<int> getFloorAndCeil(vector<int> a, int x) {
     int low = 0;
@@ -27,6 +27,6 @@ int main(){
     vector<int> a(n);
     for(int i = 0; i < n; i++) cin >> a[i];
     vector<int> ans = getFloorAndCeil(a, x);
-    for(int i = 0; i < 2; i++) cout << a[i];
+    for(int i = 0; i < 2; i++) cout << ans[i];
     return 0;
 }
