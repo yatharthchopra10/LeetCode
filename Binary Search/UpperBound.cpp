@@ -3,6 +3,7 @@ using namespace std;
 
 // Time Complexity: O(log N)
 // Space Complexity: O(1)
+// C++ STL Function: lb = upper_bound(arr.begin(), arr.end(), x) - arr.begin() -> here we subtracted arr.begin() to get an index or else without it, we will get an iterator.
 int upperBound(vector<int>& a, int x) {
     int low = 0;
     int high = a.size() - 1;
