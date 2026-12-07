@@ -1,6 +1,9 @@
 #include<iostream>
 using namespace std;
 
+// Brute Force Solution -> Linear Search with Time Complexity = O(N)
+
+// Optimal Solution
 // Time Complexity: O(log N)
 // Space Complexity: O(1)
 // Overflow Case: if low and high both become equal to INT_MAX then mid won't be able to store the value so the best solution would be to write mid = low + (high - low)/2 or we can use 'long long' data type for low, high and mid.

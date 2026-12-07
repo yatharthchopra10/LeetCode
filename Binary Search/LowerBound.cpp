@@ -1,6 +1,9 @@
 #include<iostream>
 using namespace std;
 
+// Brute Force Solution -> Linear Search with Time Complexity = O(N)
+
+// Optimal Solution
 // Time Complexity: O(log N)
 // Space Complexity: O(1)
 // C++ STL Function: lb = lower_bound(arr.begin(), arr.end(), x) - arr.begin() -> here we subtracted arr.begin() to get an index or else without it, we will get an iterator.
