@@ -1,6 +1,8 @@
 #include<iostream>
 using namespace std;
 
+// Brute Force Solution -> pass each row vector and search the target using binary search with a time complexity of O(n log m)
+
 // Optimal Solution
 // Time Complexity: O(log(m + n))
 // Space Complexity: O(1)
