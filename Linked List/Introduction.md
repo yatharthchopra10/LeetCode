@@ -1,0 +1,3 @@
+# Introduction to Linked List
+In previous problems that involved arrays and vectors, we saw elements being stored in contiguous memory, and we were not able to change the size of arrays, but in a Linked List, the elements are not stored in a contiguous memory but we can increase the size of the linked list.
+Therefore, in a liked list there isn't any concept of indexing because the elements are not in contiguous memory but are randomly stored.
