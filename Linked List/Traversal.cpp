@@ -12,6 +12,8 @@ class Node {
     }
 };
 
+// Time Complexity: O(N)
+// Space Complexity: O(1)
 int getCount(Node* head) {
     Node* temp = head;
     int count = 0;
